@@ -102,4 +102,9 @@ def goal_alerts():
     last = {}
     while True:
         d = datetime.date.today().strftime("%Y-%m-%d")
-
+==> Deploying...
+==> Setting WEB_CONCURRENCY=1 by default, based on available CPUs in the instance
+==> Running 'python main.py'
+==> Application exited early
+==> Common ways to troubleshoot your deploy: https://render.com/docs/troubleshooting-deploys
+==> Running 'python main.py'
