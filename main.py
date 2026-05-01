@@ -7,7 +7,7 @@ import datetime
 
 BOT_ID = "c878a717127a4e5001b7b131b7"
 
-app = Flask(name)
+app = Flask(__name__)
 
 def send(msg):
     requests.post("https://api.groupme.com/v3/bots/post", json={"bot_id": BOT_ID, "text": msg})
